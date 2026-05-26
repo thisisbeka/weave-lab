@@ -1,0 +1,12 @@
+# Local files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+*.log
+node_modules/
+coverage/
+/weave-*.svg

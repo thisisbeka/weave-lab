@@ -1,0 +1,13 @@
+{
+  "name": "weave-lab",
+  "version": "1.0.0",
+  "description": "Interactive weave editor with seamless SVG export",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "Beka (https://github.com/thisisbeka)"
+}

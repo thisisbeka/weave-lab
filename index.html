@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Weave Lab · Ткацкие узоры</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="weave.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <h1><span aria-hidden="true"></span>Weave Lab</h1>
+    <button id="save">Скачать SVG ↓</button>
+  </header>
+  <main>
+    <section class="panel">
+      <div class="row">
+        <h2>Раппорт</h2>
+        <select aria-label="Размер раппорта" id="size"></select>
+      </div>
+      <p>Щёлкните по клетке, чтобы поменять верхнюю нить.</p>
+      <div class="row sets">
+        <button data-kind="plain">Полотно</button>
+        <button data-kind="twill">Саржа</button>
+        <button data-kind="basket">Рогожка</button>
+        <button data-kind="diamond">Ромб</button>
+      </div>
+      <div id="grid" role="group" aria-label="Схема узора"></div>
+      <div class="row tools">
+        <button id="invert">Инверсия</button>
+        <button id="transpose">Транспонировать</button>
+        <button id="undo">Назад</button>
+      </div>
+      <div class="row colors">
+        <label><input type="color" id="warp" value="#154559"><span>Основа<small>По вертикали</small></span></label>
+        <label><input type="color" id="weft" value="#efb45f"><span>Уток<small>По горизонтали</small></span></label>
+      </div>
+    </section>
+    <section class="swatch">
+      <div class="row">
+        <h2>Образец</h2>
+        <label>Повторы <select id="repeats">
+          <option value="1">1 × 1</option><option value="2">2 × 2</option>
+          <option value="4" selected>4 × 4</option><option value="6">6 × 6</option>
+          <option value="8">8 × 8</option></select></label>
+      </div>
+      <div id="sample"></div>
+      <div id="report" role="status"></div>
+    </section>
+  </main>
+  <footer>Смена шаблона или размера заменяет схему. «Назад» отменяет последнюю правку схемы. Скачайте образец перед закрытием вкладки.</footer>
+</body>
+</html>
